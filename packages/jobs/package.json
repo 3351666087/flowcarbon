@@ -14,7 +14,7 @@
   },
   "dependencies": {
     "pg-boss": "12.35.1",
-    "postgres": "3.4.9",
+    "postgres": "4.2.0",
     "zod": "4.6.7"
   }
 }

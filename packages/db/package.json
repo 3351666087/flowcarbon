@@ -20,7 +20,7 @@
   },
   "dependencies": {
     "drizzle-orm": "^0.45.4",
-    "postgres": "^3.4.9",
+    "postgres": "^4.2.0",
     "zod": "^4.6.7"
   }
 }
